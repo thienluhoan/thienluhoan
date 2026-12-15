@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="AWS certifications from Foundational to Professional: Cloud Practitioner, AI Practitioner; Solutions Architect, Developer, CloudOps Engineer, Data Engineer, Machine Learning Engineer Associate; Solutions Architect Professional; AWS Academy Educator">
+  <title>AWS certifications</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#30363d"/></pattern>
+    <linearGradient id="pro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC46B"/><stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+    <radialGradient id="proGlow" cx="50%" cy="100%" r="70%">
+      <stop offset="0" stop-color="#FF9900" stop-opacity="0.28"/><stop offset="1" stop-color="#FF9900" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="1" y="1" width="1198" height="418" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace}
+    .bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+    .in{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .b1{animation-delay:.1s}.b2{animation-delay:.35s}.b3{animation-delay:.6s}
+    .t1{animation-delay:.7s}.t2{animation-delay:.95s}.t3{animation-delay:1.2s}
+    .chip{fill:#161b22}
+    .code{font-size:15px;font-weight:800}
+    .nm{font-size:15px;fill:#e6edf3}
+    .tier{font-size:13px;font-weight:800;letter-spacing:3px}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="#0d1117"/>
+    <rect width="1200" height="420" fill="url(#dots)" opacity="0.45"/>
+    <rect x="780" y="160" width="420" height="260" fill="url(#proGlow)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="16" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <g class="mono">
+    <text x="48" y="52" font-size="17"><tspan fill="#FF9900">❯</tspan><tspan fill="#e6edf3"> aws certifications list --verified</tspan></text>
+    <text x="1152" y="52" text-anchor="end" font-size="15" font-weight="700"><tspan fill="#FF9900">8× AWS Certified</tspan><tspan fill="#6e7681">  ·  </tspan><tspan fill="#a371f7">AWS Academy Educator</tspan></text>
+    <line x1="48" y1="74.5" x2="1152" y2="74.5" stroke="#21262d"/>
+    <line x1="48" y1="388.5" x2="1152" y2="388.5" stroke="#30363d"/>
+
+    <!-- FOUNDATIONAL -->
+    <rect class="bar b1" x="48" y="344" width="336" height="44" rx="8" fill="#30363d"/>
+    <g class="in t1">
+      <text x="66" y="372" class="tier" fill="#e6edf3">FOUNDATIONAL</text>
+      <text x="366" y="372" text-anchor="end" class="tier" fill="#8b949e">×2</text>
+      <rect class="chip" x="48" y="254" width="336" height="34" rx="8" stroke="#484f58"/>
+      <text x="64" y="276" class="code" fill="#c9d1d9">CLF</text><text x="112" y="276" class="nm">Cloud Practitioner</text>
+      <rect class="chip" x="48" y="296" width="336" height="34" rx="8" stroke="#484f58"/>
+      <text x="64" y="318" class="code" fill="#c9d1d9">AIF</text><text x="112" y="318" class="nm">AI Practitioner</text>
+    </g>
+
+    <!-- ASSOCIATE -->
+    <rect class="bar b2" x="432" y="320" width="336" height="68" rx="8" fill="#FF9900"/>
+    <g class="in t2">
+      <text x="450" y="350" class="tier" fill="#0d1117">ASSOCIATE</text>
+      <text x="750" y="350" text-anchor="end" class="tier" fill="#0d1117">×5</text>
+      <rect class="chip" x="432" y="104" width="336" height="34" rx="8" stroke="#FF9900" stroke-opacity="0.45"/>
+      <text x="448" y="126" class="code" fill="#FF9900">SAA</text><text x="496" y="126" class="nm">Solutions Architect</text>
+      <rect class="chip" x="432" y="146" width="336" height="34" rx="8" stroke="#FF9900" stroke-opacity="0.45"/>
+      <text x="448" y="168" class="code" fill="#FF9900">DVA</text><text x="496" y="168" class="nm">Developer</text>
+      <rect class="chip" x="432" y="188" width="336" height="34" rx="8" stroke="#FF9900" stroke-opacity="0.45"/>
+      <text x="448" y="210" class="code" fill="#FF9900">SOA</text><text x="496" y="210" class="nm">CloudOps Engineer</text>
+      <rect class="chip" x="432" y="230" width="336" height="34" rx="8" stroke="#FF9900" stroke-opacity="0.45"/>
+      <text x="448" y="252" class="code" fill="#FF9900">DEA</text><text x="496" y="252" class="nm">Data Engineer</text>
+      <rect class="chip" x="432" y="272" width="336" height="34" rx="8" stroke="#FF9900" stroke-opacity="0.45"/>
+      <text x="448" y="294" class="code" fill="#FF9900">MLA</text><text x="496" y="294" class="nm">Machine Learning Engineer</text>
+    </g>
+
+    <!-- PROFESSIONAL -->
+    <rect class="bar b3" x="816" y="296" width="336" height="92" rx="8" fill="url(#pro)"/>
+    <g class="in t3">
+      <text x="834" y="328" class="tier" fill="#0d1117">PROFESSIONAL</text>
+      <text x="1134" y="328" text-anchor="end" class="tier" fill="#0d1117">★ ×1</text>
+      <rect class="chip" x="816" y="248" width="336" height="34" rx="8" stroke="#FFC46B" stroke-opacity="0.8"/>
+      <text x="832" y="270" class="code" fill="#FFC46B">SAP</text><text x="880" y="270" class="nm">Solutions Architect</text>
+    </g>
+  </g>
+</svg>
